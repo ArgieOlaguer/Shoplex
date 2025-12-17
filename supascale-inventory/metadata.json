@@ -1,0 +1,5 @@
+{
+  "name": "SupaScale Inventory",
+  "description": "A high-performance inventory management system integrated with Supabase, capable of handling 20k+ records with AI-powered insights.",
+  "requestFramePermissions": []
+}
